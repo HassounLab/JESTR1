@@ -41,6 +41,7 @@ A description of the supplied data files is given below. The NPLIB1 dataset is r
 
 For the NPLIB1 dataset, some files are very large to be checked in. These are available on zenodo and the instructions for download are in the corresponding data/NPLIB1/*.txt files.
 The MassSpecGym dataset can be downloaded from the HuggingFace repository [MassSpecGym](https://huggingface.co/datasets/roman-bushuiev/MassSpecGym).
+Unlike the NPLIB1 split, the MassSpecGym split in [data/MassSpecGym/split.pkl](https://github.com/HassounLab/JESTR1/tree/main/data/MassSpecGym) lists molecule SMILES (not InChIKeys) under the keys 'train', 'valid' and 'test' (25,046, 3,386 and 3,170 molecules). These follow the official MassSpecGym folds.
 ## **Configuration file**
 
 This file is called params.yaml. The parameters set in this file are:
